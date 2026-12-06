@@ -1,0 +1,33 @@
+{
+  "title": "Коэволюция стратегий игры Три цвета",
+  "first_seed": 2601,
+  "runs": 30,
+  "minimize": true,
+  "methods": {
+    "current": "Текущие соперники",
+    "archive": "Текущие и архивные"
+  },
+  "population": 32,
+  "generations": 60,
+  "opponents": 6,
+  "archive_slots": 3,
+  "archive_capacity": 12,
+  "tournament": 3,
+  "crossover": 0.9,
+  "mutation": 0.2,
+  "sigma": 0.16,
+  "round1": [
+    1,
+    2,
+    3
+  ],
+  "round2": [
+    3,
+    2,
+    1
+  ],
+  "selected_methods": [
+    "current",
+    "archive"
+  ]
+}
